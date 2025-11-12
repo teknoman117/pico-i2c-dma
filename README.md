@@ -33,6 +33,11 @@ cmake ..
 make
 ```
 
+Examples can also optionally be disabled by specifying BUILD_EXAMPLES=OFF
+```
+cmake -DBUILD_EXAMPLES=OFF ..
+make
+```
 
 ## Usage
 

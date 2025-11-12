@@ -8,8 +8,14 @@ include(FreeRTOS_Kernel_import.cmake)
 
 project(pico_i2c_dma C CXX ASM)
 
+option(BUILD_EXAMPLES "Build examples demonstrating usage of pico-i2c-dma" ON)
+
 pico_sdk_init()
 
-add_subdirectory("examples")
+# Only build examples if they're enabled
+if(BUILD_EXAMPLES)
+    add_subdirectory("examples")
+endif()
+
 add_subdirectory("src")
 
